@@ -1,0 +1,8 @@
+``obscure_function``
+====================
+
+
+.. currentmodule:: my_project.subpackage
+
+.. autofunction:: obscure_function
+    

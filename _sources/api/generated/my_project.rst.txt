@@ -1,0 +1,63 @@
+﻿``my_project``
+==============
+
+
+.. automodule:: my_project
+
+   
+   
+   .. rubric:: Modules
+
+   .. autosummary::
+      :caption: Modules
+      :toctree:
+      :recursive:
+   
+      ~subpackage
+   
+
+   
+   
+
+   
+   
+   .. rubric:: Module Attributes
+
+   .. autosummary::
+      :caption: Attributes
+      :toctree:
+      :nosignatures:
+   
+      DEMO_DATA
+   
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+      :caption: Functions
+      :toctree:
+      :nosignatures:
+   
+      common_function
+      hello_world
+   
+   
+
+   
+
+   
+   .. rubric:: Other Objects
+
+   .. autosummary::
+      :caption: Other Objects
+      :toctree:
+      :nosignatures:
+   
+      DemoClass
+   
+   
+
+   
+   
+   
+

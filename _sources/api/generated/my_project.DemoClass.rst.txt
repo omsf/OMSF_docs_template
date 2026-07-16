@@ -1,0 +1,30 @@
+.. raw:: html
+
+   <div style="display: None;">
+
+``DemoClass``
+=============
+
+.. raw:: html
+
+   </div>
+
+
+.. currentmodule:: my_project
+
+.. autoclass:: DemoClass
+   :members:
+   :member-order: alphabetical  
+   :undoc-members:
+   :show-inheritance:
+   
+
+   
+
+   
+   
+
+   
+
+   
+   

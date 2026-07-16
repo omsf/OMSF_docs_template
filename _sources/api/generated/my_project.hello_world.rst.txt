@@ -1,0 +1,8 @@
+``hello_world``
+===============
+
+
+.. currentmodule:: my_project
+
+.. autofunction:: hello_world
+    

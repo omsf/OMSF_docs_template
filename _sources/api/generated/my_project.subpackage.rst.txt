@@ -1,0 +1,34 @@
+``subpackage``
+==============
+
+
+.. automodule:: my_project.subpackage
+
+   
+   
+   
+
+   
+   
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+      :caption: Functions
+      :toctree:
+      :nosignatures:
+   
+      common_function
+      obscure_function
+   
+   
+
+   
+
+   
+   
+
+   
+   
+   
+

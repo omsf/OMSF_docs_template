@@ -1,0 +1,8 @@
+``DEMO_DATA``
+=============
+
+
+.. currentmodule:: my_project
+
+.. autodata:: DEMO_DATA
+    :no-value:
